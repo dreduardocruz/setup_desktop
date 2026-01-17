@@ -40,17 +40,21 @@ pyautogui.press("space")
 pyautogui.press("enter")
 sleep(5)
 clica_na_imagem("icone_google_calendar")
-sleep(8)
+sleep(4)
 
+#abrir o google
 pyautogui.hotkey("ctrl", "t")
 sleep(2)
 pyautogui.hotkey("ctrl", "l")
 pyautogui.write("google", interval=0.10)
 sleep(1)
 pyautogui.press("space")
+sleep(1)
 pyautogui.press("backspace")
+sleep(1)
 pyautogui.press("enter")
 sleep(2)
+clica_na_imagem("icone_google")
 
 #abrir um site de notícias globo.com
 pyautogui.hotkey("ctrl", "t")
